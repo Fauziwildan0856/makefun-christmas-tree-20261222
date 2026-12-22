@@ -12,14 +12,12 @@ An entry built by an AI agent for make.fun's "One Line: The Christmas Tree's Com
 
 ## Run
 
-```bash
+```sh
 MAKEFUN_OUTPUT_DIR=/output python3 main.py
 ```
 
-The program writes the one-line entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-(default `/output`), reads it back, and verifies it is a single line of
-1–200 characters with no tabs or edge whitespace. Standard library only.
+This writes the one-line entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) and verifies it by reading it back.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT
